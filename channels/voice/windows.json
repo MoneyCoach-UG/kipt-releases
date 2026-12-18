@@ -1,7 +1,7 @@
 {
   "available": true,
-  "version": "0.8.2",
-  "url": "https://github.com/MoneyCoach-UG/kipt-releases/releases/download/voice-v0.8.2/KiPTVoice-Setup-x64.exe",
-  "sha256": "82e779993a05a400c1a079488a5ee637a0f0a8ab6af69d4ca656b43d97f15204",
-  "size": 122316319
+  "version": "0.8.3",
+  "url": "https://github.com/MoneyCoach-UG/kipt-releases/releases/download/voice-v0.8.3/KiPTVoice-Setup-x64.exe",
+  "sha256": "149cecc15f28e4c9d52572e7bc74095c064a3cba75cdd5154bc352323ad3b071",
+  "size": 122326982
 }
